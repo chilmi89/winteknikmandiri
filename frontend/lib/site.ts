@@ -30,7 +30,7 @@ export const site = {
     { label: "Layanan", href: "/layanan" },
     { label: "Tentang Kami", href: "/tentang-kami" },
     { label: "Galeri", href: "/galeri" },
-    { label: "FAQ", href: "/#faq" },
+    { label: "FAQ", href: "/faqs" },
     { label: "Kontak", href: "/kontak" },
   ],
   socials: [

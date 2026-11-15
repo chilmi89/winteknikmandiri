@@ -83,7 +83,7 @@ export default function LayananPage() {
                   as="h1"
                   index="01"
                   eyebrow="Layanan"
-                  title="Enam layanan, satu standar pengerjaan."
+                  title="Lima layanan, satu standar pengerjaan."
                   accent="satu standar pengerjaan."
                   description="Dari cuci AC sampai kontrak maintenance, semuanya dikerjakan dengan prosedur yang sama."
                   titleId="layanan-title"

@@ -58,7 +58,7 @@ const tentangKamiSections = [
   },
   {
     number: "04",
-    label: "Our Team & Workshop",
+    label: "Our Team",
     sublabel: "Personil teknisi spesialis & sertifikasi",
     href: "/tentang-kami#tim",
   },

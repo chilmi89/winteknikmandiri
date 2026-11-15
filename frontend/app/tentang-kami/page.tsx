@@ -532,7 +532,7 @@ export default function TentangKamiPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <SectionHeading
               index="04"
-              eyebrow="Our Team & Workshop"
+              eyebrow="Our Team"
               title="Pekerjaan teknis oleh tim berpengalaman."
               accent="tim berpengalaman."
               description="Setiap proyek ditangani teknisi bersertifikasi yang dilengkapi peralatan berstandar pabrikan dan perlengkapan keselamatan kerja."
