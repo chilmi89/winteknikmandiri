@@ -8,8 +8,10 @@ import ContactCta from "@/components/ContactCta";
 import SiteFooter from "@/components/SiteFooter";
 import FloatingTechnicianBadge from "@/components/FloatingTechnicianBadge";
 import SectionHeading from "@/components/SectionHeading";
+
 import { serviceDetails } from "@/lib/services";
 import { waLink } from "@/lib/site";
+import PricingTable from "@/components/PricingTable";
 
 export const metadata: Metadata = {
   title: "Service AC Kediri & Tarif Biaya Cuci, Pasang, Freon 2026 | CV Win Teknik Mandiri",
@@ -146,9 +148,54 @@ export default function LayananPage() {
         {/* Komponen Daftar Kategori & Kartu Layanan Dinamis dari API */}
         <ServicesClientList />
 
-        <ContactCta />
       </main>
 
+
+
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <section
+          id="biaya"
+          className=""
+        >
+          <div className="">
+            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+              <SectionHeading
+                eyebrow="Tarif & Estimasi"
+                title="Tabel harga transparan, tanpa biaya tersembunyi."
+                accent="tanpa biaya tersembunyi."
+                description="Rincian tarif per jenis pekerjaan, dari cuci AC hingga pengadaan unit dan ducting. Harga dapat berubah setelah survei lokasi."
+                titleId="biaya-title"
+                className="max-w-2xl"
+              />
+
+              <Link
+                href={waLink(
+                  "Halo CV Win Teknik Mandiri, saya ingin konsultasi tarif dan jadwal pengerjaan."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[#A82020] transition-colors ${focusRing}`}
+              >
+                <MessageCircle className="size-4" aria-hidden="true" />
+                Konsultasi tarif
+                <ArrowUpRight
+                  className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                  aria-hidden="true"
+                />
+              </Link>
+            </div>
+
+
+          </div>
+        </section>
+        <PricingTable />
+
+      </div>
+
+      <div className="mt-20 sm:mt-28">
+        <ContactCta />
+
+      </div>
       <SiteFooter activeHref="/layanan" />
       <FloatingTechnicianBadge />
     </>

@@ -147,41 +147,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section
-          id="biaya"
-          className="scroll-mt-20 border-b border-[#0A2540]/10 bg-white py-20 sm:py-28"
-        >
-          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-              <SectionHeading
-                eyebrow="Tarif & Estimasi"
-                title="Tabel harga transparan, tanpa biaya tersembunyi."
-                accent="tanpa biaya tersembunyi."
-                description="Rincian tarif per jenis pekerjaan, dari cuci AC hingga pengadaan unit dan ducting. Harga dapat berubah setelah survei lokasi."
-                titleId="biaya-title"
-                className="max-w-2xl"
-              />
-
-              <Link
-                href={waLink(
-                  "Halo CV Win Teknik Mandiri, saya ingin konsultasi tarif dan jadwal pengerjaan."
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`group inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[#A82020] transition-colors ${focusRing}`}
-              >
-                <MessageCircle className="size-4" aria-hidden="true" />
-                Konsultasi tarif
-                <ArrowUpRight
-                  className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                  aria-hidden="true"
-                />
-              </Link>
-            </div>
-
-            <PricingTable />
-          </div>
-        </section>
+        
 
        
 
