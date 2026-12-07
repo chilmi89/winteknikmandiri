@@ -1,8 +1,9 @@
+
 # dependencies
 node_modules/
 .pnp
 .pnp.js
-
+.opencode/
 # testing
 coverage/
 

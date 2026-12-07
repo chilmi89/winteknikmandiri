@@ -30,19 +30,21 @@ func main() {
 		log.Println("[INFO] No .env file found; using environment variables.")
 	}
 
+	
 	ctx := context.Background()
 
-	// Initialize database connection (PostgreSQL native via pgx).
-	if _, err := database.Connect(ctx); err != nil {
-		log.Printf("[DB WARNING] %v (continuing in offline/standalone mode)", err)
-	} else {
-		defer database.Close()
-
-		// Schema dikelola lewat file SQL di internal/database/migrations.
-		if err := database.RunMigrations(ctx, database.DB); err != nil {
-			log.Fatalf("[DB ERROR] Migrasi gagal: %v", err)
-		}
+	// Initialize database connection.
+	db, err := database.Connect(ctx)
+	if err != nil {
+		log.Fatalf("[DB ERROR] Gagal menghubungkan PostgreSQL: %v", err)
 	}
+	defer database.Close()
+
+	// Schema dikelola lewat file SQL di internal/database/migrations.
+	if err := database.RunMigrations(ctx, db); err != nil {
+		log.Fatalf("[DB ERROR] Migrasi gagal: %v", err)
+	}
+
 
 	// Inisialisasi MinIO Object Storage (non-fatal bila MinIO belum aktif).
 	storageEndpoint := os.Getenv("STORAGE_ENDPOINT")
